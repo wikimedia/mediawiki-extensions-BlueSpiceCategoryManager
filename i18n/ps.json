@@ -32,5 +32,16 @@
 	"bs-categorymanager-movecategory-confirm": "$1 وېشنيزه لېږدول شوې",
 	"bs-categorymanager-category-item-view-label": "د وېشنيزې مخ کتل",
 	"bs-categorymanager-category-item-delete-label": "ړنگول",
-	"bs-categorymanager-dlg-create-category-exists-label": "په دې نوم يوه وېشنيزه لادمخه شتون لري. مهرباني وکړئ بل نوم خوښ کړئ."
+	"bs-categorymanager-dlg-create-category-exists-label": "په دې نوم يوه وېشنيزه لادمخه شتون لري. مهرباني وکړئ بل نوم خوښ کړئ.",
+	"bs-categorymanager-deletecategory-counting": "د اغېزمنو مخونو د شمېر سم‌کتنه...",
+	"bs-categorymanager-deletecategory-affected-pages": "{{PLURAL:$1|0=دا وېشنيزه هېڅ مخ ته ټاکل شوې نه ده.|دا وېشنيزه $1 مخ ته ټاکل شوې ده. د دې ړنگول لومړی له دې مخ څخه وېشنيزې لرې کوي.|دا وېشنيزه $1 مخونو ته ټاکل شوې ده. د دې ړنگول لومړی له دې ټولو مخونو څخه وېشنيزې لرې کوي.}}",
+	"bs-categorymanager-deletecategory-action-done-label": "تړل",
+	"bs-categorymanager-deletecategory-progress-current": "له \"$1\" ($2 د $3) څخه وېشنيزه لرې کول",
+	"bs-categorymanager-deletecategory-progress-category-page": "د \"$1\" وېشنيزې مخ ړنگول...",
+	"bs-categorymanager-deletecategory-report-success": "د $1 وېشنيزه د {{PLURAL:$2|$2 مخ|$2 مخونو}} څخه لرې  او ړنگه شوه.",
+	"bs-categorymanager-deletecategory-report-failed": "وېشنيزه د $2 مخونو له ډلې له $1 څخه نشي لرې کېدای.",
+	"bs-categorymanager-deletecategory-report-kept": "$1 وېشنيزې مخ وساتل شو؛ ځکه چې وېشنيزه لا هم کارېږي. تاسو کولی شئ د پاتې مخونو پروسس کولو لپاره بيا ړنگول پيل کړئ.",
+	"bs-categorymanager-deletecategory-error-members": "د دې وېشنيزې مخونه نشي ټاکل کېدای.",
+	"bs-categorymanager-deletecategory-error-category-page": "ټول مخونه پروسس شوې دي؛ خو د $1 وېشنيزې مخ ړنگ نشو: $2",
+	"bs-categorymanager-deletecategory-error-unknown": "ناپېژانده تېروتنه"
 }
